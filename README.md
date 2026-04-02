@@ -12,7 +12,8 @@ A RESTful API for a simple digital product ordering and payment system built wit
 
 ```bash
 # 1. Clone the repository
-git clone <repo-url> && cd <repo-folder>
+git clone https://github.com/jcasare/laravel-mini-ecommerce-api.git
+cd laravel-mini-ecommerce-api
 
 # 2. Install dependencies
 composer install
